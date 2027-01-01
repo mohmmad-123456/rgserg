@@ -1,0 +1,5 @@
+# The unit tests use only the Python standard library.
+# Install Kivy separately only when running the UI on desktop:
+Kivy==2.3.1
+arabic-reshaper
+python-bidi
